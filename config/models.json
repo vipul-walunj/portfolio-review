@@ -1,0 +1,20 @@
+{
+  "confirmed": false,
+  "bands": {"asset": 5, "category": 3},
+  "overlapLimit": 40,
+  "profiles": [
+    {"name": "Conservative", "targets": {"Large Cap": 10, "Flexi Cap": 10, "Balanced Advantage": 10, "Corporate Bond": 25, "Short Term": 25, "Arbitrage": 10, "Gold & Silver": 10}},
+    {"name": "Moderately conservative", "targets": {"Large Cap": 15, "Flexi Cap": 15, "Mid Cap": 5, "Balanced Advantage": 10, "Corporate Bond": 20, "Short Term": 20, "Arbitrage": 5, "Gold & Silver": 10}},
+    {"name": "Moderate", "targets": {"Large Cap": 18, "Flexi Cap": 17, "Mid Cap": 10, "Small Cap": 5, "Sectoral / Thematic": 5, "Corporate Bond": 15, "Short Term": 15, "Arbitrage": 5, "Gold & Silver": 10}},
+    {"name": "Growth", "targets": {"Large Cap": 20, "Flexi Cap": 20, "Mid Cap": 15, "Small Cap": 10, "Sectoral / Thematic": 5, "Corporate Bond": 10, "Short Term": 8, "Arbitrage": 4, "Gold & Silver": 8}},
+    {"name": "Aggressive", "targets": {"Large Cap": 20, "Flexi Cap": 22, "Mid Cap": 20, "Small Cap": 15, "Sectoral / Thematic": 8, "Corporate Bond": 7, "Gold & Silver": 8}}
+  ],
+  "countAs": {
+    "Large Cap Index": "Large Cap", "Mid Cap Index": "Mid Cap", "Small Cap Index": "Small Cap",
+    "ELSS (Tax Saver)": "Flexi Cap", "Multi Cap": "Flexi Cap", "Focused": "Flexi Cap", "Value": "Flexi Cap", "Contra": "Flexi Cap",
+    "Banking & PSU Debt": "Corporate Bond", "Debt Index": "Corporate Bond",
+    "Overnight": "Short Term", "Liquid": "Short Term", "Money Market": "Short Term", "Ultra Short Term": "Short Term",
+    "Ultra Short to Short Term (Low Duration)": "Short Term"
+  },
+  "satellite": ["Mid Cap", "Small Cap", "Sectoral / Thematic", "International", "Other Index", "Credit Risk", "Dividend Yield", "Sectoral Debt"]
+}

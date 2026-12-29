@@ -1,0 +1,9 @@
+# Client records and downloaded fund data stay on this computer
+data/
+*.pdf
+*.enc
+
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
